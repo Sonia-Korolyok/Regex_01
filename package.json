@@ -1,0 +1,14 @@
+{
+  "name": "01_nodejs_hw_regex",
+  "version": "1.0.0",
+  "description": "homeework",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "sonia",
+  "license": "ISC",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
+}
